@@ -1,0 +1,7 @@
+{
+  "name": "htby-mainland-http-api",
+  "private": true,
+  "version": "0.0.1",
+  "description": "CloudBase HTTP API skeleton for HTBY mainland gateway",
+  "main": "index.js"
+}
